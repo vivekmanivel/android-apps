@@ -34,12 +34,13 @@
 </li><li>there is no cloud service run by us;
 </li><li>there is no advertising and no tracking.
 </li></ul>
-<p>We, the people who make it, never receive any of your data.</p>
+<p>We, the people who make it, never receive any of your data. If you choose to, you can back up to your own Google Drive, encrypted so that Google can't read it.</p>
 </div>
 
 <h2>What the app stores, and where</h2>
 <p>The app stores:</p>
 <ul><li>your accounts, transactions, budgets, plans, reminders, settings and attachments (such as receipt photos);
+</li><li>item prices you scan or type, and the return and warranty dates you add to purchases;
 </li><li>if you turn on message capture, the bank texts and notifications it has read.
 </li></ul>
 <p>They are kept only on the device where you entered them, and on devices you choose to sync with.</p>
@@ -56,21 +57,24 @@
 <ul><li>Data goes straight between your devices over your local network, encrypted with TLS 1.3, and each device checks the other's identity. No server is involved.
 </li><li>To find each other, devices announce a random name on the local network. They don't announce your name or any of your data.
 </li><li>The device name shown in <strong>Devices and sync</strong> is sent only to devices you pair.
+</li><li>On a phone, sync also runs in the background about every 15 minutes, only on Wi-Fi and only while a device is paired. You can turn this off with <strong>Sync in the background</strong> in <strong>Devices and sync</strong>.
 </li></ul>
 </li><li><strong>Google Drive backups</strong>, in the standard version only, if you turn them on:
 <ul><li>The app asks Google for access to the files it creates in your Drive (the <code>drive.file</code> permission), and nothing else. It cannot see any other file in your Drive.
-</li><li>Each backup is encrypted on your phone with your backup passphrase before it is uploaded. Receipt photos are uploaded once each, as they are stored on your phone (encrypted).
+</li><li>Each backup is encrypted on your device with your backup passphrase before it is uploaded. Receipt photos are uploaded once each, as they are stored on your device (encrypted).
 </li><li>Google can't read your backups, and nor can anyone else without the passphrase. You sign in on Google's own screens, and the app never sees your Google password.
-</li><li>On a computer (1.19 and later), you sign in on Google's page in your browser. The app keeps the resulting access in its encrypted vault, never in a backup, and you can withdraw it with <strong>Stop Drive backups</strong> or in your Google account settings.
+</li><li>On a computer (1.19 and later), you sign in on Google's page in your browser, and the app backs up once a day while it is open. The app keeps the resulting access in its encrypted vault, never in a backup, and you can withdraw it with <strong>Stop Drive backups</strong> or in your Google account settings.
 </li><li>The backups go to your own Drive, never to us. You can stop them at any time on the Backup screen, and delete the "Expense Planner backups" folder from Drive yourself.
+</li><li>The text of captured bank messages is included in Drive backups (encrypted, like everything else) unless you switch off <strong>Include captured messages</strong>.
 </li><li>If you also turn on <strong>Also copy saved exports to Drive</strong>, the reports and item prices you save as CSV or PDF are copied to an "Exports" folder there. These copies are <strong>not encrypted</strong>. Full data exports are never copied.
 </li></ul>
 </li><li><strong>Open on a computer</strong>, in the standard version only, while you have it switched on:
 <ul><li>Your phone serves Expense Planner to a browser on a computer on the same home network, over an encrypted connection.
-</li><li>It answers only devices on your home network, and only a browser you allowed on the phone by matching a 6-digit code.
+</li><li>It answers only devices on your home network, and only a browser you allowed on the phone by matching a 6-digit code. The request to allow a browser can also appear as a notification, so you can answer it without opening the app.
 </li><li>Accounts you keep on this device only are never shown.
 </li><li>The computer keeps nothing but a sign-in cookie. Nothing goes to the internet or to us.
-</li><li>From 1.17.0 the browser can also add, change and delete entries, import a bank statement (the file goes to your phone and is kept in memory only until you import it) and download reports. Every change is made on your phone, as if you had made it there.
+</li><li>The browser can also add, change and delete entries (including transfers, return and warranty dates and item prices), change this month's budget amounts, manage payees, categories and tags, import a bank statement (the file goes to your phone and is kept in memory only until you import it) and download reports. Every change is made on your phone, as if you had made it there.
+</li><li>While it is on, Android shows an ongoing notification with a <strong>Stop</strong> button.
 </li><li>It switches itself off after a while without use, or when Wi-Fi drops.
 </li></ul>
 </li></ul>
@@ -92,19 +96,19 @@
 </li><li>crash reports;
 </li><li>advertising identifiers or advertising of any kind.
 </li></ul>
-<p>It never contacts us. Apart from Google Drive, if you turn on Drive backups, it contacts no server. It needs no internet connection to work.</p>
+<p>It never contacts us. Apart from Google Drive and Google's sign-in, if you turn on Drive backups, it contacts no server. It needs no internet connection to work.</p>
 <h2>Bank texts and notifications</h2>
 <p>This applies only if you turn on message capture. It is Android only, and texts work only in the <code>full</code> version.</p>
 <ul><li>Only messages from the senders and apps you choose are read, on the device.
 </li><li>Any other message is ignored at once and never stored.
 </li><li>The text of each captured message is deleted after the time you choose: 7, 30, 90 (the default) or 365 days. What was understood from it stays, as a transaction or an item to review.
-</li><li>Captured messages are left out of backups unless you choose to include them.
+</li><li>Captured messages are left out of backup files you save unless you choose to include them. Google Drive backups include them unless you switch that off (see above).
 </li></ul>
 <h2>Permissions (Android)</h2>
 <p>Android asks you before the app can use notifications, exact alarms, SMS, notification access, the camera or nearby devices, and the app asks only when you use the feature that needs it. You can take any of these back in your device's settings. Internet and running at start-up are granted when the app is installed.</p>
 <table>
 <tr><th>Permission</th><th>Used for</th></tr>
-<tr><td>Notifications</td><td>Reminders, budget alerts and the optional quick-add notification</td></tr>
+<tr><td>Notifications</td><td>Reminders, budget alerts and the optional quick-add notification; while Open on a computer is on, its notification and requests from a browser to connect</td></tr>
 <tr><td>Alarms and reminders (exact alarms; not in the Google Play version)</td><td>Reminders at the time you set. The Google Play version uses ordinary alarms, which can arrive a few minutes late</td></tr>
 <tr><td>SMS (<code>full</code> version only)</td><td>Reading bank texts from the senders you choose</td></tr>
 <tr><td>Notification access (if you turn it on)</td><td>Reading notifications from the banking apps you choose</td></tr>
@@ -112,6 +116,8 @@
 <tr><td>Camera</td><td>Scanning a pairing code, and opening your camera app for receipt photos (asked the first time)</td></tr>
 <tr><td>Nearby devices / local network, internet (standard version only)</td><td>Syncing with your paired devices on your Wi-Fi, and Google Drive backups if you turn them on</td></tr>
 <tr><td>Google account access (standard version only, if you turn on Drive backups)</td><td>Choosing the Google account for Drive backups, on Google's own screen. The app gets access only to the files it creates</td></tr>
+<tr><td>Foreground service, connected device (standard version only)</td><td>Keeping <strong>Open on a computer</strong> running while it is switched on, with a notification you can stop it from</td></tr>
+<tr><td>Background work</td><td>Background sync on Wi-Fi with paired devices, and daily Google Drive backups if you turn them on</td></tr>
 <tr><td>Run at start-up</td><td>Putting reminders back after the phone restarts</td></tr>
 </table>
 <h2>Your data is yours</h2>
@@ -126,6 +132,9 @@
 </li><li><strong>On a computer:</strong> delete the app's data folder.
 </li></ul>
 <p>Backups and exports you saved stay wherever you put them.</p>
+<h2>Open on a computer: what it looks like</h2>
+<p>A short recording on a test phone with made-up data. Switching on <strong>Open on a computer</strong> shows an ongoing notification; a browser asks to connect and is allowed from the notification; the browser reads the records; then <strong>Stop</strong> on the notification switches it off. This is the only foreground service the app uses (connected device).</p>
+<video controls preload="metadata" width="320" style="max-width:100%;border:1px solid var(--line);border-radius:12px" src="open-on-a-computer.mp4">Your browser can’t play this video. <a href="open-on-a-computer.mp4">Download it</a>.</video>
 <h2>Children</h2>
 <p>The app is not directed at children and collects nothing from anyone.</p>
 <h2>Changes</h2>
