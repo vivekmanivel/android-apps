@@ -4,6 +4,239 @@ The text of each GitHub Release, kept here too so it travels with the code. Newe
 
 ---
 
+## v1.26.1: Fixes from testing
+
+*Android versionCode 38 · database schema 6 (unchanged)*
+
+### New
+- **Return or warranty, and item prices, on the full form** (on the phone and in the browser): set a return date or warranty, and type the prices of just the items you want to track (say milk and avocados from a big shop), before you save. Nothing is checked against the total. Items you add this way also build up **Usual items** for that shop in quick add.
+
+### Changed
+- **Quick add suggestions:** once you choose who you paid, only that payee's past entries are suggested, on one line. Once a category and an amount are both in, suggestions go away.
+
+### Fixed
+- **Overdrawn balances:** the setup wizard saved a balance typed as −500 as £0.00 without saying so, and the account form dropped a typed minus sign. Both now take a minus sign (the Overdrawn switch still works), and the wizard won't add an account whose balance it can't read.
+- Wording: Returns and warranties says where to add one; Item prices says "times bought: 2" rather than "bought 1 times".
+- **Google Drive made two backup folders with the same files** when you first connected: the first backup and the daily job ran at the same moment. Backups now run one at a time. If you already have two folders, the app keeps using the older one; you can delete the newer one in Drive.
+- **Browser:** the Add button stayed visible after signing out.
+
+### New
+- **Browser: Refresh** (or press R) gets the latest from your phone. The page also refreshes itself when you come back to its tab.
+
+---
+
+## v1.26.0: Round-ups on Home
+
+*Android versionCode 37 · database schema 6 (unchanged)*
+
+### New
+- **Home** says how much your round-ups have set aside this month, and from how many purchases.
+
+---
+
+## v1.25.0: Tidier forms
+
+*Android versionCode 36 · database schema 6 (unchanged)*
+
+### Changed
+- **The account and bill forms are grouped into sections** (for example Account, Opening balance, Details and Appearance), like the transaction form. Nothing was removed or moved off the form.
+
+---
+
+## v1.24.0: A bills pot in any currency
+
+*Android versionCode 35 · database schema 6 (unchanged)*
+
+### New
+- **Bills pot:** the pot can be held in an account in another currency. Each month's transfer is converted at your saved exchange rate; without one it waits and reminds you, rather than guessing.
+- **Make it real** asks whether to make the monthly transfer for you on the day, or remind you first.
+
+---
+
+## v1.23.0: Import any statement from the browser
+
+*Android versionCode 34 · database schema 6 (unchanged)*
+
+### New
+- **Columns and format** on the browser's Import page: choose which column is the date, amount, money out, money in, payee and so on, and the separator, decimal point, text encoding and rows to skip. Save it as a format and the phone uses it too.
+- **Allow from the notification:** when a computer asks to open Expense Planner, the phone shows a notification with **Allow** and **Deny** (check the code matches), so you needn't open the app.
+
+---
+
+## v1.22.0: Better item prices
+
+*Android versionCode 33 · database schema 6 (unchanged)*
+
+### New
+- **Price per litre or kilogram** from the size in an item's name ("2L", "500G", "6x330ML"), so different pack sizes compare fairly.
+- **Item prices as PDF** as well as CSV.
+- **Usual items:** tap a price to change it before adding, when it has gone up or down.
+
+---
+
+## v1.21.0: Background sync, your choice
+
+*Android versionCode 32 · database schema 6 (unchanged)*
+
+### New
+- **Sync in the background** (Devices screen) can be turned off. It's on by default; when off, the phone syncs only while you're using the app.
+
+---
+
+## v1.20.0: More you can change from the browser
+
+*Android versionCode 31 · database schema 6 (unchanged)*
+
+### New
+- **Edit transfers in the browser:** accounts, amount, amount received, fee, date and note.
+- **Budget:** change a line's planned amount for this month (**Change** on the Budget page).
+- **Lists** page: add, rename, hide and merge payees and categories, and add, rename and hide tags.
+- As before, a change made on the phone meanwhile wins, and the latest change can be undone.
+
+---
+
+## v1.19.0: Google Drive on Windows
+
+*Android versionCode 30 · database schema 6 (unchanged)*
+
+**Install:** `ExpensePlanner-1.19.0.msi` updates the Windows app (unsigned: **More info → Run anyway**). `ExpensePlanner-1.19.0.apk` updates the phone.
+
+### New
+- **The Windows app can back up to Google Drive**, and restore from it. Backup → Google Drive → **Back up to Google Drive** opens Google in your browser to sign in; then close the tab. It backs up once a day while the app is open, to the same "Expense Planner backups" folder as the phone, encrypted with your passphrase.
+- The sign-in is kept in the app's encrypted vault, and is never copied into a backup.
+
+---
+
+## v1.18.0: Saved exports to Drive
+
+*Android versionCode 29 · database schema 6 (unchanged)*
+
+**Install:** `ExpensePlanner-1.18.0.apk` updates 1.13.x or later in place and keeps your data. `ExpensePlanner-1.18.0.msi` updates the Windows app (unsigned: **More info → Run anyway**).
+
+### New
+- **Also copy saved exports to Drive** (More → Backup → Google Drive, off by default). Reports and item prices you save as CSV or PDF also go to an "Exports" folder beside your backups, so you can open them on any computer. These copies aren't encrypted, and the switch says so. Full data exports are never copied.
+
+---
+
+## v1.17.0: Add and edit from your computer's browser
+
+*Android versionCode 28 · database schema 6 (unchanged)*
+
+### New
+- **Add and edit in the browser.** With **Open on a computer** on, the browser can add expenses, income and transfers, edit and delete entries, and undo the latest change (button or Ctrl+Z). Keyboard: N add, J/K move, X select, E edit.
+- **Bulk edit:** tick rows, then set a category, add a tag, set a person or delete, with one undo.
+- **CSV import from the browser:** upload a statement, preview it with duplicates marked, and undo the whole import.
+- **Report downloads** as CSV or PDF, the same files the phone saves.
+- If something was changed on the phone meanwhile, the phone's version wins and the browser reloads the entry.
+
+---
+
+## v1.16.0: Open on a computer
+
+*Android versionCode 27 · database schema 6 (unchanged)*
+
+### New
+- **Open on a computer:** the phone shows your data in a laptop browser on the same Wi-Fi, with no install on the laptop. You allow each computer once on the phone. Home, transactions with search and filters, budgets and reports, to read.
+- Encrypted with the same TLS as LAN sync. It only runs while you have it switched on, and accounts kept on the phone only never appear.
+
+---
+
+## v1.15.0: Back up to your own Google Drive
+
+*29 November 2026 · Android versionCode 26 · database schema 6 (unchanged)*
+
+**Install:** `ExpensePlanner-1.15.0.apk` updates 1.13.x or 1.14.x in place and keeps your data. `ExpensePlanner-1.15.0.msi` updates the Windows app (unsigned: **More info → Run anyway**).
+
+Everything in 1.14.1, plus:
+
+### New
+- **Google Drive backups.** More → Backup → **Google Drive**. A backup each day to an "Expense Planner backups" folder in your own Drive, encrypted on the phone with your passphrase: Google can't read it. Each receipt photo is uploaded only once, so daily backups stay small. Choose Wi-Fi only, how many to keep, and whether to include captured bank messages.
+- **Restore from Google Drive** on a new or reset phone.
+- The app asks Google only for the files it creates in your Drive, nothing else. The Windows app gets Drive in 1.19.0.
+
+---
+
+## v1.14.1: Opening balances that do what you expect
+
+*29 November 2026 · Android versionCode 25 · database schema 6 (unchanged)*
+
+**Install:** `ExpensePlanner-1.14.1.apk` updates 1.13.x or 1.14.0 in place and keeps your data. `ExpensePlanner-1.14.1.msi` updates the Windows app (unsigned: **More info → Run anyway**).
+
+Everything in 1.14.0, plus:
+
+### Fixed
+- **Changing an opening balance.** When an account was overdrawn at the start, the **Overdrawn** switch stayed on after you typed a new amount, so the new amount was saved as negative and the balance moved the wrong way. The account form now shows **Balance after saving** as you type, so you can see the result before you save. You can also type a minus sign instead of using the switch.
+
+---
+
+## v1.14.0: Reminders you can rely on, and categories as you go
+
+*29 November 2026 · Android versionCode 24 · database schema 6 (unchanged)*
+
+**Install:** `ExpensePlanner-1.14.0.apk` updates 1.13.x in place and keeps your data. `ExpensePlanner-1.14.0.msi` updates the Windows app (unsigned: **More info → Run anyway**). Phone and laptop sync on 1.12.0 or later.
+
+### New
+- **Add a category while you add an expense.** Every category picker, in quick add and in the full form, has **New category or sub-category**. Give it a name and choose where it goes: as a main category, under an existing one, or under a **new main category** you name there. It is picked straight away.
+- **Background sync.** On Wi-Fi, your phone now keeps your paired laptop up to date every 15 minutes or so, even when the app isn't open.
+
+### Fixed
+- **The daily reminder now comes every day you haven't added anything.**
+  - Bills posted automatically, CSV imports and restores no longer count as "added today".
+  - The reminder now arrives on time when the phone is idle.
+  - It comes back after the app has been force-stopped.
+
+Thanks to everyone in the closed test for the feedback.
+
+---
+
+## v1.13.0: A bills pot with real money
+
+*23 November 2026 · Android versionCode 23 · database schema 6 (unchanged)*
+
+**Install:** `ExpensePlanner-1.13.0.apk` updates 1.12.x in place and keeps your data. `ExpensePlanner-1.13.0.msi` updates the Windows app (unsigned: **More info → Run anyway**). Phone and laptop sync on 1.12.0 or 1.13.0.
+
+### New
+- **Hold the bills pot in its own account.** In Bills pot, choose a savings account to hold the pot, the account to pay in from, and a day of the month. Expense Planner adds a monthly transfer for the set-aside, for you to confirm or post automatically like any other recurring transfer. It never moves money at your bank.
+- **The pot is real money:** its balance is now what's in that account (less anything that was there before), straight from your transactions.
+- **The transfer keeps up:** when you add or change a covered bill, the monthly transfer changes with it. If a month's transfer is 3 days late, you get a reminder.
+- **Pay a bill from the pot:** each covered bill can be paid from the pot account itself, so the money comes out of the pot when the bill is due.
+- **Stop using a separate account** puts everything back as it was: bills return to their own accounts and the pot is set aside inside your account again.
+
+---
+
+## v1.12.0: Usual items and item prices
+
+*22 November 2026 · Android versionCode 22 · database schema 6*
+
+**Install:** `ExpensePlanner-1.12.0.apk` updates 1.11.x in place and keeps your data; the database moves to schema 6 on first open. `ExpensePlanner-1.12.0.msi` updates the Windows app (unsigned: **More info → Run anyway**). Update the phone and the laptop together: sync needs both on 1.12.0.
+
+### New
+- **Usual items at a shop.** When you pick a shop where you've kept receipt items before, quick add offers **Usual items at …**: the things you bought on at least 2 of your last 6 visits, each at the price you last paid. Untick what you didn't buy and add the rest; the purchase is split by category as with a scanned receipt.
+- Each item's menu can **always offer** it, **never offer** it, or go back to **offer when usual**. The choice syncs.
+- **Item prices** (in More): find an item to see its price over time, the lowest, highest and average, and **where it's been cheapest in the last 90 days**, shop by shop. A price per item or per kg is shown when the receipt said how many or printed a price per kg; otherwise it's the price per purchase.
+- **By category:** what made up a category this month, item by item.
+- Both views save as **CSV**.
+
+---
+
+## v1.11.0: A calmer quick add and a tidier look
+
+*22 November 2026 · Android versionCode 21 · database schema 5 (unchanged)*
+
+**Install:** `ExpensePlanner-1.11.0.apk` updates 1.10.x in place and keeps your data. `ExpensePlanner-1.11.0.msi` updates the Windows app (unsigned: **More info → Run anyway**). Phone and laptop sync on 1.9.0 to 1.11.0.
+
+### Changed
+- **Quick add opens calm.** No grid of suggestions before you've entered anything: just one short **Recent** line with your last 3 repeats (one tap still fills everything). Turn it off in **Settings → Appearance → Show recent entries when quick add opens**.
+- **Suggestions follow what you type.** Typing who you paid shows a short list of matching payees and past entries. Once an amount, payee or category is in, the usual suggestions and categories appear.
+- If you've already entered an amount (typed or by voice), the list offers the payee alone, so your amount is never replaced.
+- **One field style everywhere.** Every form uses the same filled fields. Quick add's account, category and tags match the payee field.
+- **The transaction editor** is grouped into **Amount and account**, **Details**, and **Notes and receipts**, with one Save button at the bottom.
+
+### Still the same
+- A repeat expense is still 3 taps: open, tap the recent entry, Save.
+
+---
+
 ## v1.10.0: The loose ends
 
 *11 November 2026 · Android versionCode 20 · database schema 5 (unchanged)*

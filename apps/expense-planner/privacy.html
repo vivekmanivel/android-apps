@@ -26,69 +26,110 @@
 <body>
 <main>
 <h1>Expense Planner privacy policy</h1>
-<p class="meta">Expense Planner 1.7 by Usualy Labs, for Android, Windows, macOS and Linux. Last updated 2 November 2026.</p>
+<p class="meta">Expense Planner 1.26 by Usualy Labs, for Android, Windows, macOS and Linux. Last updated 29 November 2026.</p>
 
 <div class="summary">
-<p><strong>In short:</strong> Expense Planner keeps your money records on your own devices. There is no account to create, no cloud service run by us, and no advertising or tracking. We, the people who make it, never receive any of your data.</p>
+<p>Expense Planner keeps your money records on your own devices:</p>
+<ul><li>there is no account to create;
+</li><li>there is no cloud service run by us;
+</li><li>there is no advertising and no tracking.
+</li></ul>
+<p>We, the people who make it, never receive any of your data.</p>
 </div>
 
 <h2>What the app stores, and where</h2>
-<p>The app stores your accounts, transactions, budgets, plans, reminders, settings and attachments (such as receipt photos), and, if you turn on message capture, the bank notifications and texts it has read. They are kept only on the device where you entered them, and on devices you choose to sync with.</p>
-<ul>
-<li><strong>On a phone,</strong> the database is encrypted with a key held by Android's secure key store. That key never leaves the device.</li>
-<li><strong>On a computer,</strong> the database is encrypted with a key that comes from your passphrase.</li>
-</ul>
+<p>The app stores:</p>
+<ul><li>your accounts, transactions, budgets, plans, reminders, settings and attachments (such as receipt photos);
+</li><li>if you turn on message capture, the bank texts and notifications it has read.
+</li></ul>
+<p>They are kept only on the device where you entered them, and on devices you choose to sync with.</p>
+<p><strong>Encryption:</strong></p>
+<ul><li><strong>On a phone,</strong> the database is encrypted with a key held by Android's secure key store. That key never leaves the device.
+</li><li><strong>On a computer,</strong> the database is encrypted with a key that comes from your passphrase.
+</li></ul>
 <p>Android's cloud backup and device-to-device transfer are switched off for the app.</p>
-
 <h2>What leaves your device</h2>
 <p>Nothing leaves your device unless you choose to send it:</p>
-<ul>
-<li><strong>Backup files</strong> you make: encrypted with a passphrase you choose, and saved where you choose.</li>
-<li><strong>Exports</strong> (CSV files) and <strong>reports</strong> (PDF or CSV) you save or share. These are not encrypted, so keep them safe.</li>
-<li><strong>Sync with devices you have paired:</strong> data goes straight between your devices over your local network, encrypted with TLS 1.3, and each device checks the other's identity. No server is involved. To find each other, devices announce a random name on the local network, never your name or your data.</li>
-</ul>
-<p>An account you mark <em>Keep on this device only</em> never syncs.</p>
-
+<ul><li><strong>Backup files</strong> you make: encrypted with a passphrase you choose, and saved where you choose.
+</li><li><strong>Exports</strong> (CSV files) and <strong>reports</strong> (PDF or CSV) you save or share. These are not encrypted, so keep them safe.
+</li><li><strong>Sync with devices you have paired</strong>, in the standard version only. It works like this:
+<ul><li>Data goes straight between your devices over your local network, encrypted with TLS 1.3, and each device checks the other's identity. No server is involved.
+</li><li>To find each other, devices announce a random name on the local network. They don't announce your name or any of your data.
+</li><li>The device name shown in <strong>Devices and sync</strong> is sent only to devices you pair.
+</li></ul>
+</li><li><strong>Google Drive backups</strong>, in the standard version only, if you turn them on:
+<ul><li>The app asks Google for access to the files it creates in your Drive (the <code>drive.file</code> permission), and nothing else. It cannot see any other file in your Drive.
+</li><li>Each backup is encrypted on your phone with your backup passphrase before it is uploaded. Receipt photos are uploaded once each, as they are stored on your phone (encrypted).
+</li><li>Google can't read your backups, and nor can anyone else without the passphrase. You sign in on Google's own screens, and the app never sees your Google password.
+</li><li>On a computer (1.19 and later), you sign in on Google's page in your browser. The app keeps the resulting access in its encrypted vault, never in a backup, and you can withdraw it with <strong>Stop Drive backups</strong> or in your Google account settings.
+</li><li>The backups go to your own Drive, never to us. You can stop them at any time on the Backup screen, and delete the "Expense Planner backups" folder from Drive yourself.
+</li><li>If you also turn on <strong>Also copy saved exports to Drive</strong>, the reports and item prices you save as CSV or PDF are copied to an "Exports" folder there. These copies are <strong>not encrypted</strong>. Full data exports are never copied.
+</li></ul>
+</li><li><strong>Open on a computer</strong>, in the standard version only, while you have it switched on:
+<ul><li>Your phone serves Expense Planner to a browser on a computer on the same home network, over an encrypted connection.
+</li><li>It answers only devices on your home network, and only a browser you allowed on the phone by matching a 6-digit code.
+</li><li>Accounts you keep on this device only are never shown.
+</li><li>The computer keeps nothing but a sign-in cookie. Nothing goes to the internet or to us.
+</li><li>From 1.17.0 the browser can also add, change and delete entries, import a bank statement (the file goes to your phone and is kept in memory only until you import it) and download reports. Every change is made on your phone, as if you had made it there.
+</li><li>It switches itself off after a while without use, or when Wi-Fi drops.
+</li></ul>
+</li></ul>
+<p>The <strong>airgap</strong> version has no network access at all, so it cannot sync, back up to Drive or open on a computer.</p>
+<p>An account you mark <strong>Keep on this device only</strong> never syncs:</p>
+<ul><li>other devices don't receive it, its transactions or their photos;
+</li><li>a transfer between it and a shared account reaches them only as an adjustment on the shared account.
+</li></ul>
 <h2>Voice</h2>
-<p>Voice is turned into text by your phone's own speech recogniser. Expense Planner never records or keeps audio. Where a phone has no offline recogniser, Android's online speech service may be used; you can turn this off in Settings → Voice. Android may then send audio to its speech provider; Expense Planner itself sends nothing.</p>
-
+<p>Voice is turned into text by your phone's own speech recogniser, on the phone. Expense Planner never records or keeps audio.</p>
+<p>Where a phone has no offline recogniser, the standard version uses Android's online speech service. It is on by default and can be turned off in <strong>Settings → Voice</strong>. Android may then send audio to its speech provider; Expense Planner itself still sends nothing. The airgap version never uses it.</p>
+<p>Words you teach voice (such as "tess co" for Tesco) sync to your paired devices, like your other settings.</p>
 <h2>Receipt photos</h2>
-<p>When you scan a receipt, the photo is read on your device by Tesseract, an open-source text-recognition engine that works offline. The items and total are matched to your own categories and payees by fixed rules, with no artificial intelligence. Neither the photo nor its text is sent anywhere.</p>
-
-<h2>Bank notifications and texts</h2>
-<p>This applies only if you turn on message capture, on Android:</p>
-<ul>
-<li>Only notifications from the banking apps you choose (and, in the version downloaded directly from us, texts from the senders you choose) are read, on the device.</li>
-<li>Any other message is ignored at once and never stored.</li>
-<li>The text of each captured message is deleted after the time you choose (90 days by default). What was understood from it stays, as a transaction or an item to review.</li>
-</ul>
-<p>The Google Play version does not read text messages.</p>
-
+<p>When you scan a receipt, the photo is read on your device by Tesseract, an open-source text-recognition engine that works offline. The recognised text is matched against your own payees by fixed rules. Neither the photo nor its text is sent anywhere. The photo is kept with the transaction, like any attachment.</p>
+<p>If you correct where a receipt's total was read, the words beside it (such as "AMOUNT DUE") are remembered for that shop. They sync to your paired devices, like your other settings.</p>
 <h2>What is never collected</h2>
-<p>No analytics or usage statistics, no crash reports, no advertising identifiers and no advertising of any kind. The app never contacts us or any other server, and needs no internet connection to work.</p>
-
+<p>The app collects none of the following:</p>
+<ul><li>analytics or usage statistics;
+</li><li>crash reports;
+</li><li>advertising identifiers or advertising of any kind.
+</li></ul>
+<p>It never contacts us. Apart from Google Drive, if you turn on Drive backups, it contacts no server. It needs no internet connection to work.</p>
+<h2>Bank texts and notifications</h2>
+<p>This applies only if you turn on message capture. It is Android only, and texts work only in the <code>full</code> version.</p>
+<ul><li>Only messages from the senders and apps you choose are read, on the device.
+</li><li>Any other message is ignored at once and never stored.
+</li><li>The text of each captured message is deleted after the time you choose: 7, 30, 90 (the default) or 365 days. What was understood from it stays, as a transaction or an item to review.
+</li><li>Captured messages are left out of backups unless you choose to include them.
+</li></ul>
 <h2>Permissions (Android)</h2>
-<p>The app asks for each permission only when you turn on the feature that needs it, and you can take any back in your device's settings.</p>
+<p>Android asks you before the app can use notifications, exact alarms, SMS, notification access, the camera or nearby devices, and the app asks only when you use the feature that needs it. You can take any of these back in your device's settings. Internet and running at start-up are granted when the app is installed.</p>
 <table>
 <tr><th>Permission</th><th>Used for</th></tr>
-<tr><td>Notifications</td><td>Reminders, budget alerts and backup status</td></tr>
-<tr><td>Microphone</td><td>Voice entry</td></tr>
-<tr><td>Camera</td><td>Scanning receipts and pairing codes</td></tr>
-<tr><td>Notification access (if you turn it on)</td><td>Reading payment notifications from the banking apps you choose</td></tr>
-<tr><td>SMS (directly downloaded version only)</td><td>Reading bank texts from the senders you choose</td></tr>
-<tr><td>Exact alarms (directly downloaded version only)</td><td>Reminders at the exact time you set</td></tr>
-<tr><td>Local network and internet</td><td>Syncing with your paired devices on your own Wi-Fi</td></tr>
+<tr><td>Notifications</td><td>Reminders, budget alerts and the optional quick-add notification</td></tr>
+<tr><td>Alarms and reminders (exact alarms; not in the Google Play version)</td><td>Reminders at the time you set. The Google Play version uses ordinary alarms, which can arrive a few minutes late</td></tr>
+<tr><td>SMS (<code>full</code> version only)</td><td>Reading bank texts from the senders you choose</td></tr>
+<tr><td>Notification access (if you turn it on)</td><td>Reading notifications from the banking apps you choose</td></tr>
+<tr><td>Microphone</td><td>Voice entry, asked the first time you tap the mic</td></tr>
+<tr><td>Camera</td><td>Scanning a pairing code, and opening your camera app for receipt photos (asked the first time)</td></tr>
+<tr><td>Nearby devices / local network, internet (standard version only)</td><td>Syncing with your paired devices on your Wi-Fi, and Google Drive backups if you turn them on</td></tr>
+<tr><td>Google account access (standard version only, if you turn on Drive backups)</td><td>Choosing the Google account for Drive backups, on Google's own screen. The app gets access only to the files it creates</td></tr>
 <tr><td>Run at start-up</td><td>Putting reminders back after the phone restarts</td></tr>
 </table>
-
 <h2>Your data is yours</h2>
-<p>You can export everything as plain CSV files, make an encrypted backup and restore it here or on another device, or move to a new device by pairing it. Uninstalling the app deletes its database and files; backups and exports you saved stay wherever you put them.</p>
-
+<p>You can, at any time:</p>
+<ul><li><strong>export everything</strong> as plain CSV files;
+</li><li><strong>make an encrypted backup</strong> and restore it here or on another device;
+</li><li><strong>move to a new device</strong> by pairing it.
+</li></ul>
+<p>Deleted items are kept so you can undo, and so paired devices learn about the deletion. You can remove them for good after a backup ("Purge deleted items").</p>
+<h2>Removing everything</h2>
+<ul><li><strong>On a phone:</strong> uninstalling the app deletes its database and files.
+</li><li><strong>On a computer:</strong> delete the app's data folder.
+</li></ul>
+<p>Backups and exports you saved stay wherever you put them.</p>
 <h2>Children</h2>
 <p>The app is not directed at children and collects nothing from anyone.</p>
-
 <h2>Changes</h2>
-<p>If this policy changes, the new version is published here and ships with the app.</p>
+<p>If this policy changes, the new version ships with the app. It never applies to data you entered before without asking you first.</p>
 
 <footer>Usualy Labs · <a href="../../">Android apps</a></footer>
 </main>
