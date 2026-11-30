@@ -6,6 +6,7 @@ window.APPS = [
     "version": "1.26.1",
     "released": "2026-11-29",
     "category": "Personal finance",
+    "privacy": "apps/expense-planner/privacy.html",
     "apk": "ExpensePlanner-1.26.1.apk",
     "msi": "ExpensePlanner-1.26.1.msi",
     "summary": "A private, offline-first family expense tracker and budget planner. Quick add by voice or receipt photo, who spent it, budgets and plans, encrypted on your own devices, with a Windows companion that syncs over your home network. No accounts, no ads, no analytics.",
