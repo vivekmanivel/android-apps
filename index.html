@@ -13,16 +13,18 @@
 .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
 .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:8px}
 .card h2{font-size:1.1rem;margin:0}.meta{font-size:.82rem;color:var(--mut)}.tag{display:inline-block;font-size:.75rem;border:1px solid var(--line);border-radius:99px;padding:1px 8px;margin:0 4px 4px 0}
-a{color:var(--acc)}.btns{margin-top:auto;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+a{color:var(--acc)}a.gp{border:1px solid var(--acc);text-decoration:none;font-weight:600;padding:4px 11px;border-radius:8px}
+.own{margin-top:10px}
+.btns{margin-top:auto;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
 a.dl{background:var(--acc);color:var(--bg);text-decoration:none;font-weight:600;padding:5px 12px;border-radius:8px}
 footer{margin-top:40px;font-size:.85rem;color:var(--mut)}
 </style>
 </head>
 <body><div class="wrap">
 <h1>Android Apps</h1>
-<p class="l">Free Android apps by Usualy Labs. Each tile always links to the latest version. No accounts, nothing collected.</p>
+<p class="l">Free Android apps by Usualy Labs. Each tile always links to the latest version. No accounts, nothing collected. Also on <a href="https://play.google.com/store/apps/dev?id=8431941512791971504">Google Play (Usualy Labs)</a>.</p>
 <div class="grid" id="grid"></div>
-<footer>To install, open the downloaded APK on your phone and allow installs from your browser or files app when Android asks. A new version installs over the old one and keeps your data. The Windows installer is not signed yet: choose <b>More info → Run anyway</b>. Report problems via <a href="https://github.com/vivekmanivel/android-apps/issues">GitHub Issues</a>.</footer>
+<footer>To install, open the downloaded APK on your phone and allow installs from your browser or files app when Android asks. A new version installs over the old one and keeps your data. The Windows installer is not signed yet: choose <b>More info → Run anyway</b>. Report problems via <a href="https://github.com/vivekmanivel/android-apps/issues">GitHub Issues</a>.<p class="own">© 2026 Usualy Labs. Source code of the interactive HTML tools and the home page is MIT licensed; bundled libraries and fonts keep their own licences, listed in each project. The Android apps, and the Usualy Labs name, logo and artwork, are not open source and all rights are reserved. Data and reference material come from public sources, credited in each app, and remain the property of their owners under their own terms. Google Play is a trademark of Google LLC.</p></footer>
 </div>
 <script src="apps.js"></script>
 <script>
@@ -32,6 +34,6 @@ document.getElementById('grid').innerHTML=(window.APPS||[]).map(a=>`<div class="
 <h2>${esc(a.title)}</h2><div class="meta">v${esc(a.version)} · ${esc(a.category)} · released ${esc(a.released)} · ${esc(a.requires)}</div>
 <p>${esc(a.summary)}</p>
 <div>${(a.tags||[]).map(s=>`<span class="tag">${esc(s)}</span>`).join('')}</div>
-<div class="btns"><a class="dl" href="${REPO}/releases/download/${esc(a.slug)}/${esc(a.apk)}">Download APK</a>${a.msi?`<a href="${REPO}/releases/download/${esc(a.slug)}/${esc(a.msi)}">Windows installer</a>`:""}${a.privacy?`<a href="${esc(a.privacy)}">Privacy policy</a>`:""}<a href="${REPO}/blob/main/apps/${esc(a.slug)}/README.md">Readme</a><a href="${REPO}/blob/main/apps/${esc(a.slug)}/CHANGELOG.md">Changes</a></div></div>`).join('')||'<p>No apps yet.</p>';
+<div class="btns">${a.play?`<a class="gp" href="${esc(a.play)}">Get it on Google Play</a>`:""}<a class="dl" href="${REPO}/releases/download/${esc(a.slug)}/${esc(a.apk)}">Download APK</a>${a.msi?`<a href="${REPO}/releases/download/${esc(a.slug)}/${esc(a.msi)}">Windows installer</a>`:""}${a.privacy?`<a href="${esc(a.privacy)}">Privacy policy</a>`:""}<a href="${REPO}/blob/main/apps/${esc(a.slug)}/README.md">Readme</a><a href="${REPO}/blob/main/apps/${esc(a.slug)}/CHANGELOG.md">Changes</a></div></div>`).join('')||'<p>No apps yet.</p>';
 </script>
 </body></html>
