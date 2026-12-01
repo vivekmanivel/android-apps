@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Expense Planner user guide</title>
+<meta name="description" content="How to use Expense Planner by Usualy Labs: every feature, step by step.">
+<style>
+  :root { --bg: #ffffff; --fg: #1c1b1f; --muted: #5f5b66; --accent: #6a1b9a; --line: #e4dfea; --card: #f7f2fa; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #141218; --fg: #e8e1ec; --muted: #b5adbd; --accent: #d7a6f0; --line: #3a3440; --card: #1f1b24; }
+  }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 4px; }
+  h2 { font-size: 1.25rem; margin: 32px 0 8px; color: var(--accent); }
+  .meta { color: var(--muted); margin: 0 0 24px; }
+  .summary { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; }
+  table { width: 100%; border-collapse: collapse; margin: 8px 0; font-size: 0.95rem; }
+  th, td { text-align: left; vertical-align: top; padding: 8px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+  a { color: var(--accent); }
+  footer { margin-top: 40px; color: var(--muted); font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<main>
+<style>
+  .shots { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; margin: 16px 0; }
+  .shots img { width: 100%; border-radius: 12px; border: 1px solid var(--line); }
+  video { width: 100%; max-width: 360px; border-radius: 12px; border: 1px solid var(--line); }
+  .vids { display: flex; flex-wrap: wrap; gap: 16px; }
+</style>
+<h1>Expense Planner user guide</h1>
+<p class="meta">Expense Planner 1.27 by Usualy Labs. Last updated 30 November 2026. <a href="privacy.html">Privacy policy</a></p>
+<h2 id="see-it-in-action">See it in action</h2>
+<div class="vids">
+<figure><video src="media/demo-add-expense.mp4" controls muted playsinline preload="metadata"></video><figcaption>Adding an expense</figcaption></figure>
+<figure><video src="media/demo-plan-and-goals.mp4" controls muted playsinline preload="metadata"></video><figcaption>Budget, recurring bills and goals</figcaption></figure>
+<figure><video src="media/demo-reports.mp4" controls muted playsinline preload="metadata"></video><figcaption>Reports</figcaption></figure>
+</div>
+<div class="shots">
+<a href="store/launch/01-home.png"><img src="store/launch/01-home.png" alt="01-home" loading="lazy"></a>
+<a href="store/launch/02-quick-add.png"><img src="store/launch/02-quick-add.png" alt="02-quick-add" loading="lazy"></a>
+<a href="store/launch/03-transactions.png"><img src="store/launch/03-transactions.png" alt="03-transactions" loading="lazy"></a>
+<a href="store/launch/04-accounts.png"><img src="store/launch/04-accounts.png" alt="04-accounts" loading="lazy"></a>
+<a href="store/launch/05-plan-budget.png"><img src="store/launch/05-plan-budget.png" alt="05-plan-budget" loading="lazy"></a>
+<a href="store/launch/06-goals.png"><img src="store/launch/06-goals.png" alt="06-goals" loading="lazy"></a>
+<a href="store/launch/07-recurring.png"><img src="store/launch/07-recurring.png" alt="07-recurring" loading="lazy"></a>
+<a href="store/launch/08-reports.png"><img src="store/launch/08-reports.png" alt="08-reports" loading="lazy"></a>
+<a href="store/launch/09-report-category.png"><img src="store/launch/09-report-category.png" alt="09-report-category" loading="lazy"></a>
+<a href="store/launch/10-report-income.png"><img src="store/launch/10-report-income.png" alt="10-report-income" loading="lazy"></a>
+<a href="store/launch/11-tags.png"><img src="store/launch/11-tags.png" alt="11-tags" loading="lazy"></a>
+<a href="store/launch/12-setup-tags.png"><img src="store/launch/12-setup-tags.png" alt="12-setup-tags" loading="lazy"></a>
+</div>
+<p><em>For Expense Planner 1.27 on Android and Windows (also macOS and Linux). Last updated 30 November 2026.</em></p>
+<p>Expense Planner keeps your household's money records on your own devices. There is no account to create. It works without the internet. Adding an everyday expense takes a few seconds.</p>
+<p><strong>Contents</strong> 1. <a href="#1-getting-started">Getting started</a> 2. <a href="#2-adding-expenses-income-and-transfers">Adding expenses, income and transfers</a> 3. <a href="#3-speaking-an-entry">Speaking an entry</a> 4. <a href="#4-receipts-and-item-prices">Receipts and item prices</a> 5. <a href="#5-reading-payments-from-your-bank">Reading payments from your bank</a> 6. <a href="#6-transactions-search-and-the-calendar">Transactions, search and the calendar</a> 7. <a href="#7-accounts">Accounts</a> 8. <a href="#8-categories-tags-payees-and-people">Categories, tags, payees and people</a> 9. <a href="#9-planning-budgets-recurring-bills-and-the-forecast">Planning: budgets, recurring bills and the forecast</a> 10. <a href="#10-goals-round-ups-and-the-bills-pot">Goals, round-ups and the bills pot</a> 11. <a href="#11-debts-money-with-people-claims-returns">Debts, money with people, claims, returns</a> 12. <a href="#12-reports">Reports</a> 13. <a href="#13-home">Home</a> 14. <a href="#14-your-computer">Your computer: sync, the Windows app and Open on a computer</a> 15. <a href="#15-backups-google-drive-export-and-moving-phones">Backups, Google Drive, export and moving phones</a> 16. <a href="#16-reminders-and-notifications">Reminders and notifications</a> 17. <a href="#17-settings-security-and-privacy">Settings, security and privacy</a> 18. <a href="#18-questions-and-fixes">Questions and fixes</a></p>
+<p>---</p>
+<h2 id="1-getting-started">1. Getting started</h2>
+<p><strong>Install</strong></p>
+<ul><li>Android: from Google Play, or the APK from the <a href="https://vivekmanivel.github.io/android-apps/">download page</a>.
+</li><li>Windows: the <code>.msi</code> installer from the same page.
+</li></ul>
+<p><strong>The setup journey</strong> runs the first time you open the app. Every step can be changed later in <strong>More</strong>. It asks for: 1. <strong>Your household's name.</strong> It appears on the monthly family summary. 2. <strong>Currencies.</strong> Your main currency, and any others you use. 3. <strong>Accounts.</strong> For each account, give:</p>
+<ul><li>
+<ul><li>its name and type (current, savings, credit card, cash, loan…);
+</li><li>its balance today. For an overdrawn account or a card you owe on, type a minus sign or switch <strong>Overdrawn</strong> on. <strong>Balance after saving</strong> shows what the account will read.
+</li></ul>
+</li></ul>
+<p>4. <strong>Categories.</strong> A starter set (Housing, Utilities, Food, Transport…) with sub-categories. Keep, rename or hide any of them. 5. <strong>Tags.</strong> A starter set of tags: Holiday, Travel, Gift, Family event, Moving house, Education, Health, Work claim, Refund, Reward, One-off, Overseas, Debt repayment, Savings, Investment and Adjustment. Tags cut across categories: a hotel and a meal can both be tagged <em>Holiday</em>. Rename, hide or add your own. 6. <strong>Features.</strong> Switch on the extras you want, such as reminders, reading bank notifications or voice. Each asks for its Android permission only when you switch it on.</p>
+<p>On a computer, the app first asks for a <strong>passphrase</strong>. It encrypts the app's data there. Keep it safe: without it the data can't be opened.</p>
+<h2 id="2-adding-expenses-income-and-transfers">2. Adding expenses, income and transfers</h2>
+<p>The round buttons at the bottom right of the screen are, nearest your thumb first:</p>
+<ul><li><strong>+</strong>: add an entry;
+</li><li>the <strong>camera</strong>: add an entry from a receipt;
+</li><li>the <strong>lightning bolt</strong>: a quick expense to finish later.
+</li></ul>
+<p><strong>Quick add</strong> (the + button): 1. Type or speak the amount on the keypad. 2. Choose <strong>who you paid</strong>. Once you choose a payee, its past entries are offered on one line. Tap one to fill in the category, account and tags. 3. Choose a <strong>category</strong> if it isn't already filled in. Use <strong>New category or sub-category</strong> to make one on the spot. 4. Tap <strong>Save</strong>.</p>
+<p>A repeat expense takes three taps: open, tap the <strong>Recent</strong> entry, Save.</p>
+<p><strong>Other things in quick add:</strong></p>
+<ul><li><strong>Expense, income or transfer</strong> at the top.
+</li><li><strong>More options:</strong> date, account, note and tags.
+</li><li><strong>Repeat every month</strong> also makes a recurring item.
+</li><li><strong>Split equally with</strong> shares a bill with other people.
+</li><li><strong>Possible duplicate</strong> shows under the amount when a matching entry already exists.
+</li></ul>
+<p><strong>The full form</strong>, from <strong>⋮ Edit</strong> on any entry, has three sections: <strong>Amount and account</strong>, <strong>Details</strong> and <strong>Notes and receipts</strong>. It also has:</p>
+<ul><li><strong>Return or warranty</strong>: a return-by date and a warranty end (14, 28 or 30 days, 1 or 2 years, or a date);
+</li><li><strong>Item prices</strong>: type the prices of just the items you want to track. Nothing checks that they add up to the total;
+</li><li>splits across categories, several tags, the person who spent it, and attachments.
+</li></ul>
+<p><strong>Quick expense</strong> (the lightning button) saves "something was spent here" without an amount. Finish it later from the <strong>To finish</strong> list on Home.</p>
+<p><strong>Undo:</strong> deleting or changing in bulk shows an <strong>Undo</strong> bar for six seconds.</p>
+<h2 id="3-speaking-an-entry">3. Speaking an entry</h2>
+<p>Tap the <strong>mic</strong> in quick add and say the entry naturally, for example <em>"twelve pounds fifty at Tesco for groceries yesterday"</em>. The app fills in:</p>
+<ul><li>the amount;
+</li><li>the payee;
+</li><li>the category;
+</li><li>the account;
+</li><li>tags;
+</li><li>the date.
+</li></ul>
+<p>If it heard another amount, a <strong>Use 12</strong> button swaps it in.</p>
+<ul><li>Speech is turned into text by your phone's own recogniser. Expense Planner never records audio.
+</li><li><strong>Teach a word:</strong> if it keeps hearing "tess co", teach it that this means Tesco (<strong>Settings → Voice</strong>).
+</li><li>If your phone has no offline recogniser, Android's online speech service is used. It is on by default and you can turn it off in <strong>Settings → Voice</strong>. See <a href="https://github.com/vivekmanivel/android-apps/blob/main/apps/expense-planner/VOICE_SETUP.md">VOICE_SETUP.md</a> for phones where voice won't start.
+</li></ul>
+<h2 id="4-receipts-and-item-prices">4. Receipts and item prices</h2>
+<p><strong>Scan a receipt</strong> with the camera button: 1. Line the receipt up in the frame. The app reads it on the phone and fills in the shop, total and date. 2. <strong>Check what was read</strong> shows boxes round the lines it used. If a field is wrong, tap the right line to correct it. A corrected total is remembered for that shop. 3. Items are read too, and sorted into your categories. The entry is saved as one transaction split by category (for example Groceries £34.10 and Pets £6.00).</p>
+<p><strong>Item prices</strong> (More) shows any item's price over time:</p>
+<ul><li>the lowest, highest and average price;
+</li><li><strong>where it's been cheapest in the last 90 days</strong>;
+</li><li>a <strong>price per litre or kilogram</strong> worked out from pack sizes such as "2L" or "6x330ML".
+</li></ul>
+<p>You can save item prices as CSV or PDF.</p>
+<p><strong>Usual items at a shop:</strong> once you have kept items from a shop at least twice, quick add offers the things you usually buy there. Tap a price to change it before adding. An item's menu can make it <strong>always offer</strong> or <strong>never offer</strong>.</p>
+<h2 id="5-reading-payments-from-your-bank">5. Reading payments from your bank</h2>
+<p>The app can turn your bank's payment notifications into entries for you to check. Each one lands in <strong>Review</strong>, where you accept, change or dismiss it. Duplicates of entries you already have are spotted and not added twice.</p>
+<ul><li><strong>Banking-app notifications</strong> (every version): <strong>More → Capture → Notification access</strong>. Choose which banking apps to watch. Notifications from any other app are ignored and never stored.
+</li><li><strong>Bank texts</strong> (the full version from the download page only; not the Google Play version): choose the senders to watch.
+</li><li><strong>Teach a format:</strong> when a message isn't understood, select the amount, payee and date in it once. Messages like it are understood from then on.
+</li><li><strong>How long message text is kept:</strong> captured message text is deleted after 90 days by default. You can choose 7, 30, 90 or 365 days. What was understood from it stays.
+</li><li><strong>If Android greys out notification access</strong> ("Controlled by restricted setting") after installing from a download: open <strong>App info → ⋮ → Allow restricted settings</strong>, then try again. The setup journey shows the steps.
+</li></ul>
+<p><strong>Importing a statement:</strong> <strong>More → Import</strong> a CSV file from your bank. A preview marks duplicates, and you can undo the whole import. <strong>Columns and format</strong> lets you say which column is which. See <a href="https://github.com/vivekmanivel/android-apps/blob/main/apps/expense-planner/CSV_FORMAT.md">CSV_FORMAT.md</a>.</p>
+<h2 id="6-transactions-search-and-the-calendar">6. Transactions, search and the calendar</h2>
+<ul><li><strong>Transactions</strong> lists everything, newest first. Search by payee, note, amount, category or tag, and filter by account, date, person or tag.
+</li><li><strong>Bulk edit:</strong> long-press entries to select them, then set a category, add a tag, set a person or delete. One undo covers the lot.
+</li><li><strong>Copy as a new transaction</strong> is in the editor's menu.
+</li><li><strong>Calendar</strong> (the calendar button) shows:
+<ul><li>each day's spending, shaded against the month's busiest day;
+</li><li>a dot on days with income;
+</li><li>bills still to come;
+</li><li>a <strong>?</strong> on past days with nothing entered;
+</li><li>a ✓ on no-spend days.
+</li></ul>
+</li></ul>
+<h2 id="7-accounts">7. Accounts</h2>
+<p>The <strong>Accounts</strong> tab shows each account's balance and your <strong>net worth</strong>, in groups: Everyday, Savings, Credit, Loans and Joint. Every balance is worked out from its transactions, so it always adds up.</p>
+<ul><li><strong>Account types:</strong> current, savings, cash, wallet, credit card, loan and mortgage, in any currency. Balances in other currencies are converted at your saved rates (<strong>More → Exchange rates</strong>).
+</li><li><strong>Credit cards:</strong> set the statement day and due day for reminders and the credit report.
+</li><li><strong>Loans:</strong> the rate and monthly payment, so the debt plan and reminders can use them.
+</li><li><strong>Keep on this device only:</strong> a private account never syncs to your other devices, not even encrypted.
+</li><li><strong>Hide or close</strong> an old account. Its history stays.
+</li></ul>
+<h2 id="8-categories-tags-payees-and-people">8. Categories, tags, payees and people</h2>
+<p>On the phone they are under <strong>More</strong> (Categories, Tags, Payees); in the browser, on the <strong>Lists</strong> page.</p>
+<ul><li><strong>Categories</strong> go two levels deep, such as Food › Groceries. Rename, hide, merge or reorder them.
+</li><li><strong>Tags</strong> cut across categories. The app starts with a general set (see the setup journey). Add, rename or hide tags; a deleted starter tag doesn't come back. In quick add, tap a tag once to choose it; the full form takes several.
+</li><li><strong>Payees</strong> learn their usual category. Merge duplicates such as "TESCO STORES 2041" and "Tesco".
+</li><li><strong>People</strong> in your household. "Who spent it" shows on each entry, and a person budget (such as an allowance) counts only what that person spends.
+</li></ul>
+<h2 id="9-planning-budgets-recurring-bills-and-the-forecast">9. Planning: budgets, recurring bills and the forecast</h2>
+<p><strong>Plan → Budget:</strong> set a planned amount per category for each month, or for a period that starts on your pay day (Settings). You can see what has been spent so far and what is left. Alerts warn you as a line nears its limit.</p>
+<ul><li>The budget wizard starts you from last period, or from your recurring income, bills and goals.
+</li><li>A line can carry over what is left at the end of the period.
+</li></ul>
+<p><strong>Plan → Recurring:</strong> bills, subscriptions, salary and loan payments on any schedule (weekly, monthly, on the last working day…).</p>
+<ul><li>Each one can <strong>post automatically</strong> on the day or <strong>remind</strong> you first.
+</li><li><strong>Subscriptions</strong> (the button on this tab) shows the monthly and yearly cost, renewal dates, price changes and trial ends.
+</li></ul>
+<p><strong>Cash flow forecast</strong> (a built-in report): your balances for the coming weeks, from your recurring items. It shows when an account will run low.</p>
+<h2 id="10-goals-round-ups-and-the-bills-pot">10. Goals, round-ups and the bills pot</h2>
+<p><strong>Goals</strong> (Plan → Goals): save for a holiday, a car or an emergency fund.</p>
+<ul><li>Set a target and a date. The app shows what to put by each month.
+</li><li><strong>Contributions</strong> can be a recurring transfer to the goal's account.
+</li><li>Progress shows on Home. A goal can be paused or finished.
+</li></ul>
+<p><strong>Round-ups:</strong> on a current, cash or wallet account, a £1.97 purchase is rounded to £2.00. The 3p goes to <strong>Round-ups</strong> and can be moved to savings. Home shows what round-ups have set aside this month.</p>
+<p><strong>Bills pot</strong> (More): set money aside each month for bills that don't come monthly, such as insurance, the TV licence or water.</p>
+<ul><li>The app works out the monthly amount.
+</li><li>With <strong>Make it real</strong>, the pot is held in a savings account: a monthly transfer moves the money, and covered bills are paid from it.
+</li><li>You get a reminder if a transfer is late, or a month before a bill the pot won't cover.
+</li></ul>
+<p><strong>No-spend days:</strong> Home counts days with no everyday spending. Bills and fixed costs don't count. Gentle challenges are optional.</p>
+<h2 id="11-debts-money-with-people-claims-returns">11. Debts, money with people, claims, returns</h2>
+<ul><li><strong>Debt plan</strong> (More): choose cards and loans to clear, a monthly amount and an order:
+<ul><li><strong>Avalanche</strong>: the least interest;
+</li><li><strong>Snowball</strong>: the smallest debt first;
+</li><li>your own order. It shows the date you'll be debt-free and the interest saved. <strong>Make it my plan</strong> adds a budget line.
+</li></ul>
+</li><li><strong>Owed and owing</strong> (More): lend to or borrow from someone outside the household, settle up in part or in full, and share a balance as text. You can get a reminder if it isn't settled in two weeks.
+</li><li><strong>Split a bill:</strong> in quick add, or <strong>⋮ Split with…</strong> on a saved purchase. Split equally, by amount or by shares. Your share counts as your spending.
+</li><li><strong>Claims</strong> (More): mark a purchase <strong>To claim</strong> from your employer, then <strong>claimed</strong> and <strong>paid back</strong>. You get a reminder after 30 days. Reports can leave out money waiting to be paid back.
+</li><li><strong>Returns and warranties</strong> (More): every purchase with a return or warranty date. The reminder has <strong>Returned</strong> and <strong>Keep</strong> buttons.
+</li></ul>
+<h2 id="12-reports">12. Reports</h2>
+<p>The <strong>Reports</strong> tab has built-in reports, and you can build your own:</p>
+<ul><li>spending by category and by payee;
+</li><li>income against spending;
+</li><li>month by month;
+</li><li>net worth over time;
+</li><li>budget against actual;
+</li><li>cash flow;
+</li><li>credit cards;
+</li><li>recurring costs;
+</li><li>the <strong>monthly family summary</strong>.
+</li><li>Tap any bar, slice or row to see the transactions behind it.
+</li><li><strong>The report builder:</strong> choose the measures, grouping, filters, period and chart, then save it.
+</li><li><strong>Save or share</strong> a report as <strong>PDF</strong> or <strong>CSV</strong>.
+</li><li>Amounts in other currencies are converted. Anything that can't be converted is listed separately, never guessed.
+</li></ul>
+<h2 id="13-home">13. Home</h2>
+<p>Home shows:</p>
+<ul><li>this month's <strong>pulse</strong>: spent, left to spend, and how you're doing against your budget;
+</li><li><strong>insights</strong>, such as "Eating out is 40% higher than usual";
+</li><li>upcoming bills;
+</li><li>goals;
+</li><li>round-ups;
+</li><li>no-spend days;
+</li><li>the <strong>To finish</strong> list.
+</li></ul>
+<p>The insights are worked out by fixed rules on your device. No AI is used.</p>
+<p><strong>Widgets:</strong> add quick add, balances, budget or bills to your Android home screen. A <strong>Quick Settings tile</strong> and an optional notification also open quick add.</p>
+<h2 id="14-your-computer">14. Your computer</h2>
+<p>There are two ways to use a computer, and they can be used together.</p>
+<p><strong>A. The Windows app, synced with your phone over Wi-Fi</strong> 1. Install the <code>.msi</code> and choose a passphrase. 2. On the phone, open <strong>More → Devices and sync → Pair a device</strong>. Scan the QR code shown on the computer, or compare the six-digit code. 3. From then on, changes go both ways whenever both devices are on the same home network.</p>
+<ul><li>
+<ul><li>Sync goes straight between your devices, encrypted with TLS 1.3. It never uses the internet or a server.
+</li><li>On the phone, sync also runs in the background about every 15 minutes on Wi-Fi. You can turn this off with <strong>Sync in the background</strong>.
+</li><li>If the same thing is changed on two devices, the latest change wins, field by field. Real conflicts are shown for you to choose.
+</li></ul>
+</li></ul>
+<p><strong>B. Open on a computer (no install)</strong> 1. On the phone, open <strong>More → Open on a computer</strong> and switch it on. It shows a web address. 2. Type the address into a browser on a computer on the same Wi-Fi. 3. Allow the computer on the phone, after checking that the six-digit codes match. You can also allow it from the notification.</p>
+<p>In the browser you can:</p>
+<ul><li>see Home, transactions, accounts, budgets and reports;
+</li><li>add, edit and delete entries, transfers, return dates and item prices;
+</li><li>change this month's budget;
+</li><li>manage payees, categories and tags;
+</li><li>import a statement with full column mapping;
+</li><li>download reports.
+</li></ul>
+<p><strong>Refresh</strong> (or press R) gets the latest from the phone. Ctrl+Z undoes the latest change.</p>
+<p>While it is on, the phone shows a notification with <strong>Stop</strong>. It switches itself off after a while without use, or when Wi-Fi drops. Accounts kept on the phone only never appear in the browser.</p>
+<h2 id="15-backups-google-drive-export-and-moving-phones">15. Backups, Google Drive, export and moving phones</h2>
+<ul><li><strong>Backup files</strong> (More → Backup): a <code>.expenseplan</code> file holding everything, receipt photos included.
+<ul><li>It is encrypted with a passphrase you choose. Without it nobody can open the file, not even the developer.
+</li><li><strong>Automatic backups</strong> keep the last few to a folder you choose. They are checked weekly to make sure they can be restored.
+</li></ul>
+</li><li><strong>Google Drive</strong> (standard versions):
+<ul><li>On the phone, open <strong>More → Backup → Google Drive</strong> and sign in on Google's own screen. The app backs up once a day to an "Expense Planner backups" folder in your Drive. Backups are encrypted on your device first, so Google can't read them.
+</li><li>The Windows app can do the same (it opens Google in your browser to sign in).
+</li><li>The app can see only the files it creates in your Drive.
+</li><li><strong>Also copy saved exports to Drive</strong> copies the CSV and PDF reports you save. Those copies are not encrypted.
+</li></ul>
+</li><li><strong>Restore:</strong> on a new or reset phone, choose <strong>Restore</strong> in the setup journey or in Backup. Pick a backup file or Google Drive, then type the passphrase.
+</li><li><strong>Moving to a new phone:</strong> either restore a backup, or pair the new phone with a device that has your data and let it sync.
+</li><li><strong>Export everything</strong> (More → Export) as plain CSV files you can open anywhere. See <a href="https://github.com/vivekmanivel/android-apps/blob/main/apps/expense-planner/CSV_FORMAT.md">CSV_FORMAT.md</a>.
+</li></ul>
+<h2 id="16-reminders-and-notifications">16. Reminders and notifications</h2>
+<ul><li><strong>Daily reminder</strong> to add today's expenses. It comes only on days you haven't added anything.
+</li><li><strong>Weekly summary.</strong>
+</li><li><strong>Bill reminders</strong> and <strong>budget alerts</strong>.
+</li><li><strong>Goal, claim, loan, return and pot reminders.</strong>
+</li></ul>
+<p>The Google Play version uses ordinary alarms, which can be a few minutes late. The download version can use exact alarms. Reminders come back after the phone restarts.</p>
+<h2 id="17-settings-security-and-privacy">17. Settings, security and privacy</h2>
+<ul><li><strong>Appearance:</strong> light, dark or the system's, plus a choice of accent colours.
+</li><li><strong>Privacy:</strong> no analytics, crash reports, adverts or tracking. The app never contacts the developer.
+<ul><li>On a phone, the database is encrypted with a key held by Android's secure key store.
+</li><li>On a computer, the key comes from your passphrase.
+</li><li>The full policy is in <strong>More → Data and privacy</strong> and at the <a href="https://vivekmanivel.github.io/android-apps/apps/expense-planner/privacy.html">privacy page</a>. <strong>More → About</strong> explains the security in detail.
+</li></ul>
+</li><li><strong>Purge deleted items:</strong> deleted items are kept so you can undo, and so your other devices learn of the deletion. After a backup you can remove them for good.
+</li><li><strong>Versions:</strong>
+<ul><li><strong>Google Play:</strong> no text-message reading, no exact alarms.
+</li><li><strong>Full</strong> (download page): adds bank-text reading.
+</li><li><strong>Airgap:</strong> no network at all, so no sync, Drive or Open on a computer.
+</li></ul>
+</li></ul>
+<h2 id="18-questions-and-fixes">18. Questions and fixes</h2>
+<ul><li><strong>A balance looks wrong.</strong> Open the account and check its opening balance. Overdrawn starts need a minus sign; <strong>Balance after saving</strong> shows the result. Every balance is worked out from its transactions, so the transaction list explains it.
+</li><li><strong>Voice doesn't start.</strong> See <a href="https://github.com/vivekmanivel/android-apps/blob/main/apps/expense-planner/VOICE_SETUP.md">VOICE_SETUP.md</a>.
+</li><li><strong>Notification access is greyed out.</strong> See section 5.
+</li><li><strong>Devices don't sync.</strong> Both must be on the same home Wi-Fi, which mustn't be a guest network. The app must be open on the computer, and the phone needs the <strong>Nearby devices / local network</strong> permission.
+</li><li><strong>The browser can't connect.</strong> Use the address shown on the phone. Both devices must be on the same network, and some office or public networks block devices from reaching each other.
+</li><li><strong>Forgot the computer passphrase.</strong> It can't be recovered. Restore from a backup or re-sync from your phone after reinstalling.
+</li><li><strong>Lost the backup passphrase.</strong> That backup can't be opened. Make a new backup with a new passphrase.
+</li></ul>
+<footer>Screens use invented demo data. © Usualy Labs.</footer>
+</main></body></html>

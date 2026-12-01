@@ -3,13 +3,14 @@ window.APPS = [
   {
     "slug": "expense-planner",
     "title": "Expense Planner",
-    "version": "1.26.1",
-    "released": "2026-11-29",
+    "version": "1.27.0",
+    "released": "2026-12-01",
     "category": "Personal finance",
+    "guide": "apps/expense-planner/user-guide.html",
     "privacy": "apps/expense-planner/privacy.html",
     "play": "https://play.google.com/store/apps/details?id=com.usualylabs.expenseplanner",
-    "apk": "ExpensePlanner-1.26.1.apk",
-    "msi": "ExpensePlanner-1.26.1.msi",
+    "apk": "ExpensePlanner-1.27.0.apk",
+    "msi": "ExpensePlanner-1.27.0.msi",
     "summary": "A private, offline-first family expense tracker and budget planner. Quick add by voice or receipt photo, who spent it, budgets and plans, encrypted on your own devices, with a Windows companion that syncs over your home network. No accounts, no ads, no analytics.",
     "tags": ["Offline-first", "Encrypted on device", "Voice & receipts"],
     "requires": "Android 8.0+ · Windows"

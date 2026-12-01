@@ -34,6 +34,6 @@ document.getElementById('grid').innerHTML=(window.APPS||[]).map(a=>`<div class="
 <h2>${esc(a.title)}</h2><div class="meta">v${esc(a.version)} · ${esc(a.category)} · released ${esc(a.released)} · ${esc(a.requires)}</div>
 <p>${esc(a.summary)}</p>
 <div>${(a.tags||[]).map(s=>`<span class="tag">${esc(s)}</span>`).join('')}</div>
-<div class="btns">${a.play?`<a class="gp" href="${esc(a.play)}">Get it on Google Play</a>`:""}<a class="dl" href="${REPO}/releases/download/${esc(a.slug)}/${esc(a.apk)}">Download APK</a>${a.msi?`<a href="${REPO}/releases/download/${esc(a.slug)}/${esc(a.msi)}">Windows installer</a>`:""}${a.privacy?`<a href="${esc(a.privacy)}">Privacy policy</a>`:""}<a href="${REPO}/blob/main/apps/${esc(a.slug)}/README.md">Readme</a><a href="${REPO}/blob/main/apps/${esc(a.slug)}/CHANGELOG.md">Changes</a></div></div>`).join('')||'<p>No apps yet.</p>';
+<div class="btns">${a.play?`<a class="gp" href="${esc(a.play)}">Get it on Google Play</a>`:""}<a class="dl" href="${REPO}/releases/download/${esc(a.slug)}/${esc(a.apk)}">Download APK</a>${a.msi?`<a href="${REPO}/releases/download/${esc(a.slug)}/${esc(a.msi)}">Windows installer</a>`:""}${a.guide?`<a href="${esc(a.guide)}">User guide</a>`:""}${a.privacy?`<a href="${esc(a.privacy)}">Privacy policy</a>`:""}<a href="${REPO}/blob/main/apps/${esc(a.slug)}/README.md">Readme</a><a href="${REPO}/blob/main/apps/${esc(a.slug)}/CHANGELOG.md">Changes</a></div></div>`).join('')||'<p>No apps yet.</p>';
 </script>
 </body></html>

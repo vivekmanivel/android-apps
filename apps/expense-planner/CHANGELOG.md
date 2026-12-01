@@ -4,6 +4,25 @@ The text of each GitHub Release, kept here too so it travels with the code. Newe
 
 ---
 
+## v1.27.0: Ready for Google Play
+
+*Android versionCode 39 · database schema 6 (unchanged) · release candidate for production*
+
+### New
+- **Starter tags.** A new install starts with general tags: Holiday, Travel, Gift, Family event, Moving house, Education, Health, Work claim, Refund, Reward, One-off, Overseas, Debt repayment, Savings, Investment and Adjustment. Rename, hide or delete any of them; a deleted one doesn't come back. Existing installs get them too.
+- **User guide:** a full guide to every feature, on the download page.
+
+### Changed
+- **About** now matches the privacy policy word for word:
+  - a section on how **Open on a computer** keeps your data private;
+  - voice's online service is on by default where the phone has no offline recogniser, and can be turned off in Settings → Voice;
+  - Drive backups are encrypted on your phone or computer;
+  - copies of saved exports in Drive are not encrypted;
+  - Google Play services is credited.
+- **Notification access** says exactly what is read (amount, shop and date, only from the banking apps you pick), why, and that it is never sent to us or anyone else.
+
+---
+
 ## v1.26.1: Fixes from testing
 
 *Android versionCode 38 · database schema 6 (unchanged)*

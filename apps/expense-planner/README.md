@@ -16,3 +16,7 @@ From the [Android Apps page](https://vivekmanivel.github.io/android-apps/):
 
 ## Changes
 See [CHANGELOG.md](CHANGELOG.md).
+
+## Guide and screenshots
+- [User guide](https://vivekmanivel.github.io/android-apps/apps/expense-planner/user-guide.html), with demo videos.
+- Screenshots at Galaxy S26 Ultra size in [store/launch](store/launch) (Play-ready 1440 × 2880 copies in [store/launch/play-1440x2880](store/launch/play-1440x2880)); the screenshots currently on Google Play are in [store/current](store/current). All use invented demo data.
