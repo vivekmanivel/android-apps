@@ -78,7 +78,7 @@ document.getElementById('grid').innerHTML=(window.APPS||[]).slice().sort((a,b)=>
 <p>${esc(a.summary)}</p>
 <div>${(a.tags||[]).map(s=>`<span class="tag">${esc(s)}</span>`).join('')}</div>
 <div class="btns">${a.play?`<a class="gp" href="${esc(a.play)}">Get it on Google Play</a>`:''}<a class="dl" href="${REPO}/releases/download/${esc(a.slug)}/${esc(a.apk)}">Download APK</a>${a.msi?`<a href="${REPO}/releases/download/${esc(a.slug)}/${esc(a.msi)}">Windows installer</a>`:''}
-<div class="links">${a.privacy?`<a href="${esc(a.privacy)}">Privacy policy</a>`:''}<a href="${REPO}/blob/main/apps/${esc(a.slug)}/README.md">Readme</a><a href="${REPO}/blob/main/apps/${esc(a.slug)}/CHANGELOG.md">Changes</a></div></div></article>`).join('')||'<p>No apps yet.</p>';
+<div class="links">${a.guide?`<a href="${esc(a.guide)}"><b>User guide</b></a>`:''}${a.privacy?`<a href="${esc(a.privacy)}">Privacy policy</a>`:''}<a href="${REPO}/blob/main/apps/${esc(a.slug)}/README.md">Readme</a><a href="${REPO}/blob/main/apps/${esc(a.slug)}/CHANGELOG.md">Changes</a></div></div></article>`).join('')||'<p>No apps yet.</p>';
 function applyTheme(t){if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);else document.documentElement.removeAttribute('data-theme');document.getElementById('themeBtn').textContent='Theme: '+(t==='light'?'Light':t==='dark'?'Dark':'Auto')}
 function getTheme(){try{return localStorage.getItem('tools-theme')||'auto'}catch(e){return 'auto'}}
 document.getElementById('themeBtn').onclick=()=>{const o=['auto','light','dark'],n=o[(o.indexOf(getTheme())+1)%3];try{localStorage.setItem('tools-theme',n)}catch(e){}applyTheme(n)};
