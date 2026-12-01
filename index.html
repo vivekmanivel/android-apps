@@ -4,36 +4,84 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Android Apps · Usualy Labs</title>
-<meta name="description" content="Free, private Android apps by Usualy Labs. Download the latest APK.">
+<meta name="description" content="Free, private Android apps by Usualy Labs. Get them on Google Play or download the latest APK.">
+<link rel="icon" href="usualy-labs-icon.png">
+<script>try{var t=localStorage.getItem('tools-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
 <style>
-:root{--bg:#fafaf7;--fg:#1d1d1b;--mut:#5f6368;--card:#fff;--line:#e3e1da;--acc:#1f6f5c}
-@media (prefers-color-scheme:dark){:root{--bg:#141413;--fg:#ecebe6;--mut:#a6a59f;--card:#1e1e1c;--line:#33322e;--acc:#6cc4a9}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,sans-serif}
-.wrap{max-width:1000px;margin:0 auto;padding:32px 16px}h1{margin:0 0 4px}p.l{color:var(--mut);margin:0 0 28px}
-.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;display:flex;flex-direction:column;gap:8px}
-.card h2{font-size:1.1rem;margin:0}.meta{font-size:.82rem;color:var(--mut)}.tag{display:inline-block;font-size:.75rem;border:1px solid var(--line);border-radius:99px;padding:1px 8px;margin:0 4px 4px 0}
-a{color:var(--acc)}a.gp{border:1px solid var(--acc);text-decoration:none;font-weight:600;padding:4px 11px;border-radius:8px}
-.own{margin-top:10px}
-.btns{margin-top:auto;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
-a.dl{background:var(--acc);color:var(--bg);text-decoration:none;font-weight:600;padding:5px 12px;border-radius:8px}
-footer{margin-top:40px;font-size:.85rem;color:var(--mut)}
+:root{color-scheme:light;--bg:#FFF8F0;--sky1:#E3F3EE;--sky2:#FFF1E4;--sky3:#ECE8F4;--hill1:#CDEBDC;--hill2:#A6DFC7;--surface:#FFFFFF;--ink:#262D4F;--muted:#5A6080;--line:#EADFD3;--navy:#262D4F;--coral:#C9502F;--coral-bg:#F2775A;--sun:#FFC94A;--mint:#4DBF8E;--lilac:#8C90BE;--shadow:0 6px 20px rgba(38,45,79,.08)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#151A30;--sky1:#1A2440;--sky2:#22213A;--sky3:#1B1D36;--hill1:#1E3B35;--hill2:#1A332E;--surface:#1F2541;--ink:#EEF0FA;--muted:#A9AECB;--line:#2E3558;--navy:#EEF0FA;--coral:#FF8A6E;--coral-bg:#FF8A6E;--shadow:0 6px 20px rgba(0,0,0,.3)}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#151A30;--sky1:#1A2440;--sky2:#22213A;--sky3:#1B1D36;--hill1:#1E3B35;--hill2:#1A332E;--surface:#1F2541;--ink:#EEF0FA;--muted:#A9AECB;--line:#2E3558;--navy:#EEF0FA;--coral:#FF8A6E;--coral-bg:#FF8A6E;--shadow:0 6px 20px rgba(0,0,0,.3)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--coral)}
+a:focus-visible,.btn:focus-visible{outline:2px solid var(--coral);outline-offset:3px}
+.hero{position:relative;overflow:hidden;background:linear-gradient(115deg,var(--sky2) 0%,var(--sky1) 45%,var(--sky3) 100%);padding:18px 16px 80px}
+.hero::after{content:"";position:absolute;left:-5%;right:-5%;bottom:-40px;height:100px;background:var(--hill2);border-radius:50% 50% 0 0/100% 100% 0 0;box-shadow:0 -20px 0 var(--hill1)}
+.bar{max-width:1040px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:12px;position:relative;z-index:2}
+.home{display:inline-flex;align-items:center;gap:8px;font-weight:700;color:var(--navy);text-decoration:none}
+.home img{width:32px;height:32px;border-radius:50%}
+.home span{color:var(--coral-bg)}
+.btn{font:600 13.5px system-ui,sans-serif;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:999px;padding:7px 14px;cursor:pointer}
+.btn:hover{border-color:var(--coral);color:var(--coral)}
+.sun{position:absolute;left:8%;top:46%;width:48px;height:48px;border-radius:50%;background:var(--sun);box-shadow:0 0 0 12px rgba(255,201,74,.18),0 0 50px 24px rgba(255,201,74,.22)}
+.moon{position:absolute;right:9%;top:44%;width:44px;height:44px;border-radius:50%;box-shadow:-11px 6px 0 0 var(--navy);transform:rotate(-20deg)}
+.intro{position:relative;z-index:2;text-align:center;max-width:700px;margin:22px auto 0}
+h1{margin:0;font-size:clamp(34px,6vw,54px);line-height:1.05;letter-spacing:-.02em;font-weight:800;color:var(--navy)}
+.lede{margin:10px 0 0;color:var(--muted)}
+.play{display:inline-block;margin-top:12px;font-weight:700}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px 40px;position:relative;z-index:3}
+.grid{display:grid;gap:24px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));margin-top:-40px}
+.card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:28px 22px 20px;display:flex;flex-direction:column;gap:10px;box-shadow:var(--shadow)}
+.card::before{content:"";position:absolute;top:-9px;left:50%;width:64px;height:18px;margin-left:-32px;border-radius:3px;background:var(--tape)}
+.card:nth-child(3n+1){--tape:var(--coral-bg)}.card:nth-child(3n+2){--tape:var(--mint)}.card:nth-child(3n){--tape:var(--lilac)}
+.head{display:flex;gap:14px;align-items:center}
+.head img{width:60px;height:60px;border-radius:15px;flex:none;box-shadow:0 2px 8px rgba(38,45,79,.15)}
+.card h2{font-size:1.25rem;margin:0;line-height:1.2}
+.meta{font-size:.82rem;color:var(--muted)}
+.card p{margin:0}
+.tag{display:inline-block;font-size:.75rem;border:1px solid var(--line);border-radius:99px;padding:1px 9px;margin:0 4px 4px 0;color:var(--muted)}
+.btns{margin-top:auto;display:flex;gap:10px 14px;flex-wrap:wrap;align-items:center;font-size:.92rem}
+a.gp,a.dl{text-decoration:none;font-weight:700;padding:6px 13px;border-radius:999px}
+a.gp{background:var(--navy);color:var(--bg)}
+a.dl{border:1.5px solid var(--coral);color:var(--coral)}
+.links{display:flex;gap:14px;flex-wrap:wrap;width:100%;font-size:.88rem}
+footer{margin-top:36px;padding-top:16px;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}
+footer p{margin:6px 0}
+@media (max-width:640px){.sun{left:4%;top:30%;width:30px;height:30px}.moon{right:5%;top:30%;width:30px;height:30px}}
 </style>
 </head>
-<body><div class="wrap">
-<h1>Android Apps</h1>
-<p class="l">Free Android apps by Usualy Labs. Each tile always links to the latest version. No accounts, nothing collected. Also on <a href="https://play.google.com/store/apps/dev?id=8431941512791971504">Google Play (Usualy Labs)</a>.</p>
-<div class="grid" id="grid"></div>
-<footer>To install, open the downloaded APK on your phone and allow installs from your browser or files app when Android asks. A new version installs over the old one and keeps your data. The Windows installer is not signed yet: choose <b>More info → Run anyway</b>. Report problems via <a href="https://github.com/vivekmanivel/android-apps/issues">GitHub Issues</a>.<p class="own">© 2026 Usualy Labs. Source code of the interactive HTML tools and the home page is MIT licensed; bundled libraries and fonts keep their own licences, listed in each project. The Android apps, and the Usualy Labs name, logo and artwork, are not open source and all rights are reserved. Data and reference material come from public sources, credited in each app, and remain the property of their owners under their own terms. Google Play is a trademark of Google LLC.</p></footer>
+<body>
+<header class="hero">
+<div class="sun" aria-hidden="true"></div>
+<div class="moon" aria-hidden="true"></div>
+<div class="bar"><a class="home" href="/"><img src="usualy-labs-icon.png" alt="" width="32" height="32">Usualy <span>Labs</span></a><button class="btn" id="themeBtn" type="button" title="Switch between automatic, light and dark">Theme: Auto</button></div>
+<div class="intro">
+<h1>Android apps</h1>
+<p class="lede">Free Android apps by Usualy Labs. Each card always links to the latest version. No accounts, nothing collected.</p>
+<a class="play" href="https://play.google.com/store/apps/dev?id=8431941512791971504">Usualy Labs on Google Play →</a>
+</div>
+</header>
+<div class="wrap">
+<main class="grid" id="grid"></main>
+<footer>
+<p>To install from a download, open the APK on your phone and allow installs from your browser or files app when Android asks. A new version installs over the old one and keeps your data. The Windows installer is not signed yet: choose <b>More info → Run anyway</b>. Report problems via <a href="https://github.com/vivekmanivel/android-apps/issues">GitHub Issues</a>; never post personal or company information there.</p>
+<p>Privacy: this page collects nothing and sets no cookies; your theme choice is remembered only in your browser. Each app has its own privacy note.</p>
+<p>© 2026 Usualy Labs. Source code of the interactive HTML tools and the home page is MIT licensed; bundled libraries and fonts keep their own licences, listed in each project. The Android apps, and the Usualy Labs name, logo and artwork, are not open source and all rights are reserved. Data and reference material come from public sources, credited in each app, and remain the property of their owners under their own terms. Google Play is a trademark of Google LLC.</p>
+</footer>
 </div>
 <script src="apps.js"></script>
 <script>
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const REPO='https://github.com/vivekmanivel/android-apps';
-document.getElementById('grid').innerHTML=(window.APPS||[]).slice().sort((a,b)=>a.title.localeCompare(b.title,"en-GB")).map(a=>`<div class="card">
-<h2>${esc(a.title)}</h2><div class="meta">v${esc(a.version)} · ${esc(a.category)} · released ${esc(a.released)} · ${esc(a.requires)}</div>
+document.getElementById('grid').innerHTML=(window.APPS||[]).slice().sort((a,b)=>a.title.localeCompare(b.title,"en-GB")).map(a=>`<article class="card">
+<div class="head">${a.icon?`<img src="${esc(a.icon)}" alt="" width="60" height="60">`:''}<div><h2>${esc(a.title)}</h2><div class="meta">v${esc(a.version)} · ${esc(a.category)} · released ${esc(a.released)} · ${esc(a.requires)}</div></div></div>
 <p>${esc(a.summary)}</p>
 <div>${(a.tags||[]).map(s=>`<span class="tag">${esc(s)}</span>`).join('')}</div>
-<div class="btns">${a.play?`<a class="gp" href="${esc(a.play)}">Get it on Google Play</a>`:""}<a class="dl" href="${REPO}/releases/download/${esc(a.slug)}/${esc(a.apk)}">Download APK</a>${a.msi?`<a href="${REPO}/releases/download/${esc(a.slug)}/${esc(a.msi)}">Windows installer</a>`:""}${a.guide?`<a href="${esc(a.guide)}">User guide</a>`:""}${a.privacy?`<a href="${esc(a.privacy)}">Privacy policy</a>`:""}<a href="${REPO}/blob/main/apps/${esc(a.slug)}/README.md">Readme</a><a href="${REPO}/blob/main/apps/${esc(a.slug)}/CHANGELOG.md">Changes</a></div></div>`).join('')||'<p>No apps yet.</p>';
+<div class="btns">${a.play?`<a class="gp" href="${esc(a.play)}">Get it on Google Play</a>`:''}<a class="dl" href="${REPO}/releases/download/${esc(a.slug)}/${esc(a.apk)}">Download APK</a>${a.msi?`<a href="${REPO}/releases/download/${esc(a.slug)}/${esc(a.msi)}">Windows installer</a>`:''}
+<div class="links">${a.privacy?`<a href="${esc(a.privacy)}">Privacy policy</a>`:''}<a href="${REPO}/blob/main/apps/${esc(a.slug)}/README.md">Readme</a><a href="${REPO}/blob/main/apps/${esc(a.slug)}/CHANGELOG.md">Changes</a></div></div></article>`).join('')||'<p>No apps yet.</p>';
+function applyTheme(t){if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);else document.documentElement.removeAttribute('data-theme');document.getElementById('themeBtn').textContent='Theme: '+(t==='light'?'Light':t==='dark'?'Dark':'Auto')}
+function getTheme(){try{return localStorage.getItem('tools-theme')||'auto'}catch(e){return 'auto'}}
+document.getElementById('themeBtn').onclick=()=>{const o=['auto','light','dark'],n=o[(o.indexOf(getTheme())+1)%3];try{localStorage.setItem('tools-theme',n)}catch(e){}applyTheme(n)};
+applyTheme(getTheme());
 </script>
 </body></html>

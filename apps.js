@@ -2,6 +2,7 @@
 window.APPS = [
   {
     "slug": "expense-planner",
+    "icon": "apps/expense-planner/icon.png",
     "title": "Expense Planner",
     "version": "1.27.0",
     "released": "2026-12-01",
@@ -17,6 +18,7 @@ window.APPS = [
   },
   {
     "slug": "ingredient-advisor",
+    "icon": "apps/ingredient-advisor/icon.svg",
     "title": "Food Ingredient Advisor",
     "version": "0.3.0",
     "released": "2026-10-11",
